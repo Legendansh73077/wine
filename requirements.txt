@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+scikit-learn
+plotly
+matplotlib
+joblib
+pillow
+streamlit-option-menu
+streamlit-extras
